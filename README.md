@@ -24,9 +24,9 @@ Open in PlatformIO and upload with ST-Link V2.
 Hobby project, not a certified automotive part. Use a fuse and install at your own risk.
 ## Sensor wiring
 ```
-3.3V --[R1 220R]--+--[1k]--+-- ADC (PAx)
-                  |        |
-           [sensor 100R] [100nF]
-                  |        |
-GND --------------+--------+
+3.3V --[100R]--+-- ADC (PAx)
+               |
+        [sensor 100R]
+               |
+GND -----------+
 ```
