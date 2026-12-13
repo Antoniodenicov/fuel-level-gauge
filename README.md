@@ -30,3 +30,9 @@ Hobby project, not a certified automotive part. Use a fuse and install at your o
                |
 GND -----------+
 ```
+## Photos
+![Photo 1](IMG_20261213_092711.jpg)
+![Photo 2](IMG_20261213_092748.jpg)
+![Photo 3](IMG_20261213_092800.jpg)
+![Photo 4](IMG_20261213_092812.jpg)
+![Photo 5](IMG_20261213_092855.jpg)
